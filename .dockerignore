@@ -4,8 +4,20 @@ static/
 index.html
 .git/
 README.md
-__pycache__
-*.pyc
+**/__pycache__
+**/*.py[cod]
 .git
-.env
+
+# Virtual environments
 venv
+.venv
+env
+
+# Local configuration and secrets (never bake these into the image)
+**/.env
+**/.env.*
+**/cookies.txt
+.claude
+
+# Private documents
+**/*.docx
